@@ -3,7 +3,16 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist/public",
   "framework": "vite",
+  "headers": [{
+    "source": "/downloads/synthya-company-profile-ko.pdf",
+    "headers": [
+      { "key": "Content-Type", "value": "application/pdf" },
+      { "key": "Content-Disposition", "value": "attachment; filename=\"synthya-company-profile-ko.pdf\"" },
+      { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+    ]
+  }],
   "redirects": [
+    { "source": "/ko/overview/", "destination": "/ko/overview", "permanent": true },
     {
       "source": "/",
       "has": [
@@ -25,6 +34,11 @@
     { "source": "/en/company/", "destination": "/en/company", "permanent": true }
   ],
   "rewrites": [
+    { "source": "/ko/overview", "destination": "/ko/overview/index.html" },
+    { "source": "/ko/syncad", "destination": "/ko/syncad/index.html" },
+    { "source": "/en/syncad", "destination": "/en/syncad/index.html" },
+    { "source": "/ko/synbim", "destination": "/ko/synbim/index.html" },
+    { "source": "/en/synbim", "destination": "/en/synbim/index.html" },
     { "source": "/ko/company", "destination": "/ko/company/index.html" },
     { "source": "/en/company", "destination": "/en/company/index.html" },
     { "source": "/ko/", "destination": "/ko/index.html" },

@@ -6,13 +6,15 @@
   "scripts": {
     "dev": "vercel dev --listen 5000",
     "dev:vite": "vite dev --port 5000",
-    "build": "vite build",
+    "build": "vite build && npm run pdf:generate",
+    "pdf:generate": "node scripts/generate-profile-pdf.mjs",
     "start": "vercel dev --listen 5000",
     "check": "tsc",
     "db:push": "drizzle-kit push"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
+    "@fontsource-variable/pretendard": "5.2.2",
     "@hookform/resolvers": "^3.10.0",
     "@neondatabase/serverless": "^0.10.4",
     "@radix-ui/react-accordion": "^1.2.12",
@@ -70,6 +72,7 @@
     "zod-validation-error": "^3.4.0"
   },
   "devDependencies": {
+    "@sparticuz/chromium": "158.0.1",
     "@tailwindcss/vite": "^4.1.14",
     "@types/node": "^20.19.0",
     "@types/react": "^19.2.0",
@@ -78,7 +81,9 @@
     "@vitejs/plugin-react": "^5.0.4",
     "autoprefixer": "^10.4.21",
     "drizzle-kit": "^0.31.4",
+    "pdf-lib": "1.17.1",
     "postcss": "^8.5.6",
+    "puppeteer-core": "26.2.0",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.20.5",
     "typescript": "5.6.3",

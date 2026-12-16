@@ -4,6 +4,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/Home";
 import Company from "@/pages/CompanyDetail";
+import Product from "@/pages/Product";
+import Overview from "@/pages/Overview";
 import { DemoRequestModal } from "@/components/DemoRequestModal";
 
 function App() {
@@ -13,7 +15,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        {isCompanyPage ? <Company /> : <Home />}
+        {/^\/ko\/overview\/?$/.test(window.location.pathname) ? <Overview /> : isCompanyPage ? <Company /> : /\/syncad\/?$/.test(window.location.pathname) ? <Product product="syncad" /> : /\/synbim\/?$/.test(window.location.pathname) ? <Product product="synbim" /> : <Home />}
         <DemoRequestModal />
       </TooltipProvider>
     </QueryClientProvider>

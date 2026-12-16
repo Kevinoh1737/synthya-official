@@ -114,7 +114,7 @@ export function DemoRequestModal() {
         </button>
 
         <div className="demo-modal-intro">
-          <p className="demo-modal-kicker">SYNTHYA · VIBECAD</p>
+          <p className="demo-modal-kicker">SYNTHYA · SynCAD & SynBIM</p>
           <h2 id="demo-modal-title">
             {isEnglish ? "Start with one recurring drawing." : "반복되는 도면 한 장에서 시작."}
           </h2>

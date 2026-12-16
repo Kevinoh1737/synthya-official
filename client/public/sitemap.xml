@@ -31,4 +31,29 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://www.synthya.ai/ko/company" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.synthya.ai/en/company" />
   </url>
+  <url>
+    <loc>https://www.synthya.ai/ko/syncad</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.synthya.ai/ko/syncad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synthya.ai/en/syncad" />
+  </url>
+  <url>
+    <loc>https://www.synthya.ai/en/syncad</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.synthya.ai/ko/syncad" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synthya.ai/en/syncad" />
+  </url>
+  <url>
+    <loc>https://www.synthya.ai/ko/synbim</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.synthya.ai/ko/synbim" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synthya.ai/en/synbim" />
+  </url>
+  <url>
+    <loc>https://www.synthya.ai/en/synbim</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://www.synthya.ai/ko/synbim" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.synthya.ai/en/synbim" />
+  </url>
+  <url>
+    <loc>https://www.synthya.ai/ko/overview</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>

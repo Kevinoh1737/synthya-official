@@ -1,0 +1,274 @@
+.relaunch { background:#fff; color:#111c2e; }
+.interpretation-layout { display:grid; grid-template-columns:1fr 1.15fr; gap:64px; align-items:start; }
+.interpretation-premise { background:#101e32; color:#f5f8ff; padding:38px; border-radius:12px; }
+.interpretation-premise>span { color:#a7bdf2; font-size:13px; }
+.interpretation-premise h3 { font-size:30px; font-weight:600; line-height:1.45; margin:22px 0; }
+.interpretation-premise p { color:#bbc9dd; }
+.interpretation-points { list-style:none; display:grid; gap:26px; counter-reset:interpretation; }
+.interpretation-points li { border-top:1px solid #dce2ea; padding-top:24px; position:relative; padding-left:44px; }
+.interpretation-points li::before { counter-increment:interpretation; content:"0" counter(interpretation); position:absolute; left:0; top:28px; font-size:12px; color:#3c60da; }
+.interpretation-points h3,.expansion-flow h3 { font-size:21px; font-weight:600; margin-bottom:10px; }
+.interpretation-points p,.expansion-flow p { color:#536175; }
+.expansion-flow { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+.expansion-flow li { border-top:2px solid #93a9e5; padding:26px 0; }
+html[lang="en"] .relaunch p,html[lang="en"] .relaunch h1,html[lang="en"] .relaunch h2 { word-break:normal; }
+@media(max-width:767px) {
+ .interpretation-layout,.expansion-flow { grid-template-columns:1fr; gap:26px; }
+ .interpretation-premise { padding:26px; }
+ .interpretation-premise h3 { font-size:26px; }
+}
+.relaunch main { padding-top:70px; }
+.relaunch h1,.relaunch h2,.relaunch h3 { word-break:keep-all; text-wrap:balance; letter-spacing:-.035em; }
+.relaunch p { word-break:keep-all; line-height:1.8; }
+.relaunch .site-shell { max-width:1320px; }
+.relaunch section[id],.relaunch article[id] { scroll-margin-top:24px; }
+.relaunch-hero { padding-top:100px; padding-bottom:60px; }
+.relaunch-hero-copy { max-width:1050px; margin-bottom:54px; }
+.relaunch-hero h1 { font-size:clamp(36px,4vw,62px); font-weight:650; line-height:1.22; margin:22px 0 26px; }
+.relaunch-hero-copy>p:not(.story-label) { max-width:100%; color:#536175; font-size:19px; }
+.story-label { color:#3459dc; font-weight:650; font-size:13px; letter-spacing:.04em; }
+.hero-actions { display:flex; flex-wrap:wrap; align-items:center; gap:28px; margin-top:32px; }
+.relaunch .button-primary { border-radius:8px; min-height:48px; display:inline-flex; align-items:center; gap:16px; }
+.text-link { display:inline-flex; align-items:center; gap:12px; font-weight:600; min-height:44px; color:#2348c6; }
+.text-link:hover { text-decoration:underline; text-underline-offset:5px; }
+.story-section { padding:88px 0; border-top:1px solid #e5e9ef; }
+.story-tint { background:#f5f7fa; }
+.story-heading { max-width:100%; margin-bottom:42px; }
+.story-heading h2 { max-width:800px; }
+.story-heading h2,.relaunch-contact h2 { font-size:clamp(28px,2.8vw,40px); font-weight:650; line-height:1.35; margin:14px 0 20px; }
+.story-heading>p { color:#536175; font-size:18px; }
+.bim-filter-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.bim-filter-pair>div { min-width:0; display:flex; flex-direction:column; }
+.bim-filter-pair h3 { display:flex; justify-content:space-between; align-items:center; gap:16px; font-size:18px; font-weight:600; margin-bottom:16px; }
+.bim-filter-pair h3 svg { color:#3459dc; flex-shrink:0; }
+.bim-filter-pair .evidence-image { display:flex; flex-direction:column; flex:1; }
+.bim-filter-pair .evidence-image>button { aspect-ratio:870 / 255; }
+.bim-filter-capture { display:grid; grid-template-columns:280fr 590fr; width:100%; height:100%; align-items:center; background:#0d1119; }
+.bim-filter-capture img { display:block; width:100%; height:auto; min-width:0; object-fit:contain; }
+.evidence-dialog .bim-filter-capture { height:auto; }
+.bim-filter-pair .evidence-image>button img { width:100%; height:100%; object-fit:contain; }
+.bim-filter-pair figcaption { flex:1; }
+@media(max-width:767px) { .bim-filter-pair { grid-template-columns:1fr; gap:24px; } .bim-filter-pair h3 svg { transform:rotate(90deg); } }
+.evidence-image { margin:0; min-width:0; border:1px solid #dce2ea; border-radius:12px; overflow:hidden; background:#0d121a; }
+.evidence-image>button { display:block; width:100%; cursor:zoom-in; }
+.evidence-image img { width:100%; display:block; height:auto; }
+.relaunch-hero .evidence-image>button { max-height:520px; overflow:hidden; }
+.relaunch-hero .evidence-image img { object-fit:cover; object-position:top; }
+.evidence-image figcaption { display:flex; justify-content:space-between; gap:16px; background:#fff; color:#5a687a; font-size:13px; padding:14px 20px; line-height:1.6; }
+.evidence-dialog { max-width:96vw!important; width:1400px!important; max-height:94dvh; overflow:auto; padding:24px!important; }
+.evidence-dialog img { width:100%; height:auto; }
+.product-pair { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+.product-pair article { background:#fff; border:1px solid #dce2ea; border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+.product-pair-copy { padding:36px; flex:1; }
+.product-pair h3 { font-size:38px; font-weight:650; margin:20px 0 8px; }
+.product-pair p { font-size:19px; }
+.product-pair ul { padding:22px 0; color:#536175; display:grid; gap:10px; }
+.product-pair li { padding-left:16px; position:relative; }
+.product-pair li:before { content:""; position:absolute; left:0; top:.65em; width:4px; height:4px; background:#8797ae; }
+.product-pair article>img { width:100%; height:270px; object-fit:cover; object-position:top; border-top:1px solid #dce2ea; }
+.availability { display:inline-block; color:#4d617d; font-size:12px; line-height:1.5; font-weight:600; border-left:2px solid #3e63df; padding-left:10px; }
+.delegation-layout { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:start; }
+.delegation-statement { background:#10213b; color:white; padding:42px; border-radius:12px; }
+.delegation-statement h3 { font-size:29px; line-height:1.45; font-weight:600; margin-bottom:20px; }
+.delegation-statement p { color:#bcc9dc; }
+.task-chain { list-style:none; }
+.task-chain li { display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #dce2ea; padding:22px 0; }
+.task-chain li:first-child { padding-top:0; }
+.task-chain h3 { font-size:20px; font-weight:600; margin-bottom:8px; }
+.task-chain p { color:#536175; }
+.task-chain svg { flex-shrink:0; color:#3559ce; }
+.review-flow { counter-reset:review; display:grid; grid-template-columns:repeat(3,1fr); gap:36px; list-style:none; }
+.review-flow li { padding:28px 0; border-top:2px solid #bac9ed; position:relative; }
+.review-flow li:before { counter-increment:review; content:"0" counter(review); position:absolute; right:0; color:#8293ad; font-size:13px; }
+.review-flow svg { color:#3b5bd6; margin-bottom:22px; }
+.review-flow h3 { font-size:22px; font-weight:600; margin-bottom:12px; }
+.review-flow p { color:#536175; }
+.scope-note { font-size:14px!important; line-height:1.75!important; color:#4b5c73; margin-top:24px; }
+.knowledge-architecture { border:1px solid #dce2ea; border-radius:12px; overflow:hidden; }
+.knowledge-top { background:white; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:40px; padding:42px; }
+.knowledge-top h3 { font-size:23px; font-weight:600; margin:20px 0 10px; }
+.knowledge-top svg { color:#365bd5; }
+.knowledge-top p { color:#536175; }
+.core-foundation { padding:28px 42px; display:flex; justify-content:space-between; gap:24px; background:#122440; color:#ced9ec; }
+.core-foundation strong { color:white; }
+.onboarding-paths { display:grid; grid-template-columns:1.6fr 1fr; gap:50px; margin-top:44px; }
+.onboarding-paths h3 { font-size:22px; font-weight:600; margin:14px 0; }
+.onboarding-paths p { color:#536175; }
+.onboarding-paths article+article { padding-left:32px; border-left:1px solid #d5dce7; }
+.relaunch-contact { padding:90px 0; background:#eaf0fc; }
+.relaunch-contact p { color:#536175; max-width:100%; margin:0 0 28px; font-size:18px; }
+.product-intro { padding-top:90px; padding-bottom:84px; }
+.product-name { font-size:18px; font-weight:650; color:#3359d6; }
+.product-intro h1 { font-size:clamp(36px,4vw,56px); max-width:900px; line-height:1.3; margin:22px 0; font-weight:650; }
+.product-intro>p:not(.product-name) { max-width:100%; font-size:20px; color:#536175; margin-bottom:30px; }
+.cad-comparison { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.cad-comparison .evidence-image>button { aspect-ratio:1.45; background:#f8f6ed; }
+.cad-comparison img { width:100%; height:100%; object-fit:cover; }
+.execution-strip { display:flex; flex-wrap:wrap; gap:32px; padding:28px 0 0; }
+.execution-strip span { display:flex; align-items:center; gap:10px; color:#536175; }
+.execution-strip svg { color:#3c60da; }
+.deliverable-grid { display:grid; grid-template-columns:1fr 1fr; gap:0 48px; }
+.deliverable-grid article { padding:28px 0; border-top:1px solid #d4dce8; }
+.deliverable-grid h3 { font-size:25px; font-weight:600; margin:16px 0 10px; }
+.deliverable-grid p { color:#536175; }
+.scope-details { border-top:1px solid #d4dce8; margin-top:24px; padding-top:22px; }
+.scope-details summary { cursor:pointer; font-weight:600; padding:12px 0; }
+.scope-details p { color:#536175; max-width:850px; padding:12px 0; }
+.simulation-note { display:grid; grid-template-columns:1fr 1.5fr; gap:50px; }
+.simulation-note h2 { font-size:28px; margin-top:18px; font-weight:600; }
+.simulation-note p { color:#536175; }
+.bim-benefits { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; padding-top:36px; }
+.bim-benefits svg { color:#365bd5; }
+.bim-benefits h3 { font-size:21px; margin:14px 0 8px; font-weight:600; }
+.bim-benefits p { color:#536175; }
+.roadmap-columns { display:grid; grid-template-columns:1fr 1fr; gap:60px; }
+.roadmap-columns h3 { font-size:26px; font-weight:600; margin:24px 0; }
+.roadmap-columns ul,.roadmap-columns ol { padding-left:20px; display:grid; gap:18px; color:#536175; line-height:1.7; }
+.roadmap-columns ul { list-style:disc; }
+.roadmap-columns ol { list-style:decimal; }
+.relaunch a:focus-visible,.relaunch button:focus-visible,.relaunch summary:focus-visible { outline:3px solid #3c60da; outline-offset:4px; }
+@media(max-width:767px) {
+ .relaunch .site-shell { width:calc(100% - 40px); }
+ .relaunch #model-filter .evidence-image>button { height:auto; aspect-ratio:870 / 255; overflow:hidden; }
+ .relaunch #model-filter .evidence-image img { height:100%; width:100%; object-fit:contain; }
+ .relaunch-hero,.product-intro { padding-top:48px; padding-bottom:44px; }
+ .relaunch-hero-copy { margin-bottom:32px; }
+ .relaunch-hero h1 { font-size:34px; }
+ .relaunch-hero h1 br { display:none; }
+ .relaunch-hero-copy>p:not(.story-label),.story-heading>p,.product-intro>p:not(.product-name) { font-size:16px; }
+ .story-section { padding:52px 0; }
+ .story-heading { margin-bottom:28px; }
+ .hero-actions { gap:12px 22px; margin-top:24px; }
+ .product-pair,.delegation-layout,.review-flow,.knowledge-top,.onboarding-paths,.cad-comparison,.deliverable-grid,.simulation-note,.bim-benefits,.roadmap-columns { grid-template-columns:1fr; gap:26px; }
+ .product-pair-copy,.delegation-statement { padding:26px; }
+ .product-pair article>img { height:240px; object-position:left top; }
+ .relaunch-hero .evidence-image>button { height:260px; max-height:none; }
+ .relaunch-hero .evidence-image img { width:100%; height:100%; object-fit:cover; object-position:left top; }
+ .evidence-image figcaption { font-size:14px; padding:14px; }
+ .review-flow li { padding:22px 0 0; }
+ .knowledge-top { padding:28px; }
+ .knowledge-arrow { transform:rotate(90deg); }
+ .core-foundation { flex-direction:column; padding:26px; gap:12px; line-height:1.8; }
+ .onboarding-paths article+article { padding:24px 0 0; border-left:0; border-top:1px solid #d5dce7; }
+ .relaunch-contact { padding:56px 0; }
+ .execution-strip { gap:18px 24px; font-size:14px; }
+ .bim-benefits article { border-top:1px solid #dce2ea; padding-top:22px; }
+ .evidence-dialog { padding:18px!important; }
+ .evidence-dialog img { min-width:720px; }
+}
+.brand-wordmark-only {
+  clip-path: polygon(0 0, 100% 0, 100% 65%, 25% 65%, 25% 100%, 0 100%);
+}
+.evidence-image figcaption { font-size:14px; color:#46566b; }
+.evidence-hint { display:flex; align-items:center; gap:8px; min-height:44px; margin-top:4px; font-weight:600; color:#284aa8; cursor:zoom-in; text-decoration:underline; text-underline-offset:4px; }
+.evidence-dialog.evidence-dialog-detail { width:850px!important; }
+.bim-view-controls { display:inline-flex; gap:4px; flex-shrink:0; }
+.bim-view-controls button { display:grid; place-items:center; width:44px; height:44px; padding:10px; border-radius:8px; color:#526078; border:1px solid #c7d1df; background:#fff; }
+.bim-view-controls button[aria-pressed="true"] { background:#e9efff; color:#183985; border-color:#6c86ca; }
+.bim-view-controls button:hover { border-color:#284aa8; }
+.bim-view-controls svg { width:22px; height:22px; }
+.bim-caption-mode { display:flex; align-items:center; gap:10px; justify-content:space-between; }
+.bim-caption-mode>span { min-width:0; }
+.bim-view-controls button:focus-visible, .bim-view-stack:focus-visible { outline:3px solid #6289ff; outline-offset:-3px; }
+.bim-view-stack { display:grid!important; width:100%; cursor:pointer!important; background:#0d121a; }
+.bim-view-stack img { grid-area:1 / 1; width:100%; height:auto; min-width:0!important; transition:opacity 180ms ease-out; }
+.bim-view-comparison figcaption small { display:block; font-size:14px; margin-top:4px; }
+.bim-comparison-dialog .bim-view-controls { padding:8px; border-radius:8px; }
+.bim-comparison-dialog p { font-size:14px; color:#46566b; }
+@media(prefers-reduced-motion:reduce) { .bim-view-stack img { transition:none; } }
+.availability { font-size:14px; color:#435874; }
+.output-edit-note { margin-top:32px; padding-top:28px; border-top:1px solid #d4dce8; }
+.output-edit-note h3 { font-size:24px; font-weight:600; margin-bottom:12px; }
+.output-edit-note p { color:#536175; max-width:75ch; }
+@media(max-width:767px) {
+ .evidence-cad>button { height:300px; overflow:hidden; }
+ .evidence-cad>button img { width:100%; height:100%; object-fit:cover; object-position:60% 48%; transform:scale(1.8); transform-origin:60% 48%; }
+ .deliverable-grid { gap:0; }
+ .deliverable-grid article { padding:20px 0; }
+ .deliverable-grid h3 { margin:0 0 8px; }
+}
+.bim-detail-pair { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; max-width: 1360px; margin-inline: auto; }
+.bim-detail-pair .evidence-image { margin-top: 16px; }
+.bim-detail-pair .story-label { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+.bim-detail-pair .story-label svg { flex-shrink:0; }
+.bim-flow-note { max-width:1360px; margin:20px auto 0; }
+.bim-detail-pair>div { display:flex; flex-direction:column; min-width:0; }
+.bim-detail-pair .evidence-image { display:flex; flex-direction:column; flex:1; }
+.bim-detail-pair .evidence-image>button { flex-shrink:0; }
+.bim-detail-pair .evidence-image figcaption { flex:1; }
+.bim-detail-pair .evidence-image figcaption>span { display:flex; flex-direction:column; width:100%; }
+.bim-detail-pair .evidence-hint { margin-top:auto; padding-top:4px; }
+.bim-detail-pair .evidence-image>button { aspect-ratio:5 / 3; overflow:hidden; }
+.bim-detail-pair .evidence-image>button img { width:100%; height:100%; object-fit:contain; }
+.bim-detail-pair .bim-list-column .evidence-image>button img { object-fit:cover; object-position:center top; }
+@media (max-width: 1000px) { .bim-detail-pair { grid-template-columns: 1fr; gap: 32px; } .bim-detail-pair .story-label svg { transform:rotate(90deg); } }
+.workflow-diagram { margin:32px 0 0; padding:36px; background:#fff; border:1px solid #cbd5e3; border-radius:12px; color:#172b48; }
+.workflow-diagram h3 { font-size:22px; line-height:1.4; font-weight:650; margin:16px 0 8px; }
+.workflow-diagram p { font-size:15px; color:#52657d; margin:0; }
+.workflow-diagram figcaption { font-size:13px; color:#52657d; margin-top:24px; padding-top:20px; border-top:1px solid #d8e1ec; }
+.diagram-flow { display:grid; grid-template-columns:1fr 44px 1fr 44px 1fr; align-items:stretch; list-style:none; padding:0; gap:12px; }
+.diagram-flow>li:not(.diagram-connector) { padding:20px 16px; }
+.diagram-connector { display:flex; align-items:center; justify-content:center; }
+.diagram-arrow { color:#365bd5; width:28px; height:28px; flex-shrink:0; }
+.diagram-symbol { display:block; width:40px; height:40px; stroke-width:1.5; color:#365bd5; }
+.diagram-owner { display:flex; align-items:center; gap:8px; color:#52657d; font-size:13px; margin-bottom:28px; }
+.diagram-owner svg { width:16px; height:16px; }
+.diagram-agent { background:#edf2ff; border-radius:12px; }
+.diagram-return { display:flex; align-items:center; justify-content:center; gap:12px; border:1px solid #9eb1de; border-top:0; margin:12px 32px 0; padding:20px 12px 14px; border-radius:0 0 12px 12px; color:#274b9f; font-size:14px; }
+.diagram-return svg { flex-shrink:0; width:20px; }
+.diagram-example { display:block; margin-top:22px; font-size:12px; color:#354d7a; }
+.diagram-example b { display:block; font-size:16px; margin-top:6px; }
+.diagram-accepted { display:flex; gap:6px; align-items:center; margin-top:22px; font-size:12px; color:#28614f; }
+.diagram-accepted svg { width:18px; flex-shrink:0; }
+.schematic-diagram { display:grid; grid-template-columns:1.4fr 90px 1fr; align-items:center; }
+.schematic-inputs { display:grid; gap:14px; }
+.diagram-input { display:flex; gap:20px; align-items:center; padding:20px 0; }
+.diagram-input>svg { width:32px; height:32px; flex-shrink:0; color:#365bd5; }
+.diagram-input strong { display:block; font-size:20px; margin-bottom:8px; }
+.diagram-or { font-size:12px; color:#52657d; display:flex; align-items:center; gap:14px; }
+.diagram-or::before,.diagram-or::after { content:""; height:1px; background:#d8e1ec; flex:1; }
+.diagram-merge { display:flex; align-items:center; color:#365bd5; }
+.diagram-result { background:#11243e; color:#fff; padding:28px; border-radius:12px; }
+.diagram-result>svg:first-child { width:28px; height:28px; margin-bottom:16px; }
+.diagram-result strong { display:block; font-size:25px; }
+.diagram-result svg:last-child { width:100%; margin-top:20px; fill:none; stroke:#a6bdff; stroke-width:2; }
+.schematic-diagram figcaption { grid-column:1/-1; }
+.bim-sync-control { display:flex; align-items:center; justify-content:center; gap:12px; font-size:15px; margin-bottom:30px; }
+.bim-sync-control svg { width:20px; flex-shrink:0; }
+.bim-sync-pair { display:grid; grid-template-columns:1fr 160px 1fr; align-items:center; text-align:center; }
+.bim-sync-pair>div>svg { max-width:280px; width:100%; height:140px; fill:none; stroke:#7186a4; stroke-width:2; stroke-linejoin:round; }
+.bim-sync-pair .diagram-highlight { stroke:#3459dc; stroke-width:5; }
+.bim-sync-link { display:flex; flex-direction:column; align-items:center; gap:12px; color:#274b9f; font-size:14px; }
+.bim-sync-pair .bim-sync-link>.diagram-arrow { width:28px; height:28px; stroke:#365bd5; }
+@media(max-width:767px) {
+ .workflow-diagram { padding:24px 20px; }
+ .diagram-flow { grid-template-columns:1fr; gap:4px; }
+ .diagram-flow>li:not(.diagram-connector) { padding:18px 12px; }
+ .diagram-connector { padding:10px 0; }
+ .diagram-arrow { transform:rotate(90deg); }
+ .diagram-owner { margin-bottom:16px; }
+ .diagram-return { margin:20px 0 0; text-align:left; }
+ .schematic-diagram,.bim-sync-pair { grid-template-columns:1fr; }
+ .diagram-merge { justify-content:center; padding:20px; }
+ .diagram-merge svg { transform:rotate(90deg); }
+ .bim-sync-link { padding:24px 0; }
+ .bim-sync-control { align-items:flex-start; }
+}
+.workflow-diagram figcaption,.diagram-owner,.diagram-example,.diagram-accepted,.diagram-or { font-size:14px; }
+.bim-elevation-concept{margin:0;border:1px solid #dce2ea;border-radius:12px;overflow:hidden;background:#0d121a}
+#bim-edit-sync{scroll-margin-top:110px}
+.bim-concept-notice{padding:16px 22px;color:#e2e9f5;font-size:14px;font-weight:600;border-bottom:1px solid #334155}
+.bim-concept-image{display:block;width:100%;cursor:zoom-in}
+.bim-concept-image img{display:block;width:100%;height:auto}
+.bim-elevation-concept figcaption{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 24px;background:#fff;color:#46566b}
+.bim-elevation-concept figcaption p{margin:0;font-size:16px;max-width:75ch}
+.bim-elevation-concept figcaption .bim-concept-disclaimer{margin-top:6px;font-size:14px}
+.bim-elevation-concept .evidence-hint{flex-shrink:0}
+.bim-concept-image:focus-visible,.bim-concept-scroll:focus-visible{outline:3px solid #416bff;outline-offset:-3px}
+.bim-concept-dialog{width:min(1500px,96vw)!important;max-width:96vw!important;max-height:94dvh;padding:0!important;display:flex!important;flex-direction:column;gap:0!important;overflow:hidden}
+.bim-concept-dialog-heading{padding:22px 54px 18px 24px;flex-shrink:0}
+.bim-concept-dialog-heading p{margin:8px 0 0;color:#46566b;font-size:14px;line-height:1.6}
+.bim-concept-scroll{overflow:auto;min-height:0;background:#0d121a;overscroll-behavior:contain}
+.bim-concept-scroll img{display:block;width:100%;min-width:1100px;height:auto;max-width:none}
+.bim-concept-dialog>button{min-width:44px;min-height:44px;top:8px;right:8px}
+@media(max-width:767px){.bim-concept-notice{padding:14px 16px}.bim-elevation-concept figcaption{display:block;padding:16px}.bim-elevation-concept .evidence-hint{margin-top:12px}.bim-concept-dialog-heading{padding:20px 54px 16px 16px}}

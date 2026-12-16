@@ -5,12 +5,14 @@ import type { Language } from "@/lib/language";
 
 const navLinksByLanguage = {
   ko: [
-    { href: "#product", label: "Product" },
-    { href: "#intelligence", label: "Implementation" },
+    { href: "/ko/syncad", label: "SynCAD" },
+    { href: "/ko/synbim", label: "SynBIM" },
+    { href: "#intelligence", label: "도입 방법" },
     { href: "/ko/company", label: "Company" },
   ],
   en: [
-    { href: "#product", label: "Product" },
+    { href: "/en/syncad", label: "SynCAD" },
+    { href: "/en/synbim", label: "SynBIM" },
     { href: "#intelligence", label: "Implementation" },
     { href: "/en/company", label: "Company" },
   ],
@@ -26,7 +28,7 @@ function Brand({ language }: { language: Language }) {
       <img
         src={brandLockup}
         alt="Synthya"
-        className="h-auto w-[11.5rem] object-contain sm:w-[13rem]"
+        className={`h-auto w-[11.5rem] object-contain sm:w-[13rem] ${language === "en" ? "brand-wordmark-only" : ""}`}
       />
     </a>
   );
@@ -40,9 +42,10 @@ type NavbarProps = {
 export function Navbar({ language = "ko", onLanguageChange = () => undefined }: NavbarProps) {
   const [open, setOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("");
-  const demoLabel = language === "en" ? "Request a demo" : "데모 요청";
+  const demoLabel = language === "en" ? "Contact us" : "상담 문의";
   const navLinks = navLinksByLanguage[language];
-  const isCompanyPage = window.location.pathname.includes("/company");
+  const isCompanyPage = /\/(company|syncad|synbim)\/?$/.test(window.location.pathname);
+  const isActive = (href: string) => href.startsWith("#") ? !isCompanyPage && activeSection === href : window.location.pathname.replace(/\/$/, "") === href;
   const homePath = language === "en" ? "/en/" : "/ko/";
 
   useEffect(() => {
@@ -90,8 +93,8 @@ export function Navbar({ language = "ko", onLanguageChange = () => undefined }: 
             <a
               key={link.href}
               href={link.href.startsWith("#") && isCompanyPage ? `${homePath}${link.href}` : link.href}
-              className={`desktop-nav-link ${(isCompanyPage && link.label === "Company") || activeSection === link.href ? "active" : ""}`}
-              aria-current={(isCompanyPage && link.label === "Company") || activeSection === link.href ? "location" : undefined}
+              className={`desktop-nav-link ${isActive(link.href) ? "active" : ""}`}
+              aria-current={isActive(link.href) ? "location" : undefined}
             >
               {link.label}
             </a>

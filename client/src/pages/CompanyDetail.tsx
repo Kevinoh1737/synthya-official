@@ -4,6 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import fullLogo from "@/assets/images/synthya-brand-2026-horizontal.png";
 import { LANGUAGE_STORAGE_KEY, type Language } from "@/lib/language";
+import { companyHistory } from "@/content/company";
 
 export default function CompanyDetail() {
   const [language, setLanguage] = useState<Language>(() => window.location.pathname.startsWith("/en") ? "en" : "ko");
@@ -19,26 +20,16 @@ export default function CompanyDetail() {
     window.location.assign(nextLanguage === "en" ? "/en/company" : "/ko/company");
   };
 
-  const history = isEnglish ? [
-    ["2020–2024", "Built and operated speech AI models", "In-house work across text-to-speech, voice cloning, speech recognition, denoising, and GPU training infrastructure."],
-    ["2024", "Launched a global AI audio production service", "Production experience serving professional content workflows across multiple languages and markets."],
-    ["2025", "Expanded into publishing and on-premise AI", "Commercial audiobook production and a security-sensitive, on-premise AI deployment for professional work."],
-    ["2026–", "From generative models to design execution", "A proprietary browser CAD engine, Omni Intelligence, and private design agents for rule-driven engineering work."],
-  ] : [
-    ["2020–2024", "음성 AI 모델 직접 개발·운영", "음성 합성, 보이스 클로닝, 음성 인식, 노이즈 제거와 GPU 학습 인프라까지 축적한 모델 엔지니어링 경험"],
-    ["2024", "글로벌 AI 오디오 제작 서비스", "여러 언어와 시장의 전문 콘텐츠 제작 업무를 실제로 운영하며 확보한 상용화 경험"],
-    ["2025", "출판·온프레미스 AI로 확장", "상업 오디오북 제작과 보안이 중요한 전문 업무를 위한 온프레미스 AI 구축"],
-    ["2026–", "생성 모델에서 설계 실행으로", "자체 브라우저 CAD 엔진, Omni Intelligence, 고객 전용 설계 에이전트로 이어지는 기술 전환"],
-  ];
+  const history = companyHistory[language];
 
   const vision = isEnglish ? [
     { state: "PROVEN FIRST", title: "Smoke-control design", body: "The first proving ground for drawing interpretation, CAD measurement, calculation, and rule-based drafting.", icon: Layers3, active: true },
     { state: "EXPANDING", title: "Fire-protection engineering", body: "Extending the execution engine across regulations, multiple systems, and field exceptions.", icon: ShieldCheck, active: false },
-    { state: "OUR DIRECTION", title: "VibeCAD platform", body: "A professional environment where each company can turn its own rules and knowledge into executable design workflows.", icon: Sparkles, active: false },
+    { state: "OUR DIRECTION", title: "Expansion across engineering domains", body: "A professional environment where each company can turn its own rules and knowledge into executable design workflows.", icon: Sparkles, active: false },
   ] : [
     { state: "PROVEN FIRST", title: "제연설계", body: "도면 판독, CAD 실측, 계산, 규칙 기반 작도를 검증하는 첫 번째 전문 설계 영역", icon: Layers3, active: true },
     { state: "EXPANDING", title: "소방설계", body: "법령, 이종 설비, 현장 예외까지 처리하도록 확장되는 설계 실행 엔진", icon: ShieldCheck, active: false },
-    { state: "OUR DIRECTION", title: "VibeCAD 플랫폼", body: "각 회사의 규칙과 지식을 실행 가능한 설계 흐름으로 전환하는 전문 설계 환경", icon: Sparkles, active: false },
+    { state: "OUR DIRECTION", title: "다양한 설계 분야로 확장", body: "각 회사의 규칙과 지식을 실행 가능한 설계 흐름으로 전환하는 전문 설계 환경", icon: Sparkles, active: false },
   ];
 
   return (
@@ -48,7 +39,7 @@ export default function CompanyDetail() {
         <section className="company-hero-grid border-b border-slate-200 pt-[70px]">
           <div className="site-shell py-20 md:py-28">
             <a href={isEnglish ? "/en/" : "/ko/"} className="inline-flex items-center gap-2 text-sm font-semibold text-slate-500 transition hover:text-blue-600">
-              <ArrowLeft className="h-4 w-4" /> {isEnglish ? "Back to VibeCAD" : "VibeCAD로 돌아가기"}
+              <ArrowLeft className="h-4 w-4" /> {isEnglish ? "Back to products" : "제품 소개로 돌아가기"}
             </a>
             <div className="mt-14 grid gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:items-end">
               <div>
@@ -64,7 +55,7 @@ export default function CompanyDetail() {
                 <a href="#agent-harness" className="button-primary mt-8">{isEnglish ? "See how the team operates" : "AI 개발팀 운영 구조 보기"}<ArrowRight className="h-4 w-4" /></a>
               </div>
               <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-[0_24px_70px_rgba(15,23,42,.08)] md:p-10">
-                <img src={fullLogo} alt="Synthya" className="w-full max-w-md mix-blend-multiply" />
+                <img src={fullLogo} alt="Synthya" className={`w-full max-w-md mix-blend-multiply ${isEnglish ? "brand-wordmark-only" : ""}`} />
                 <div className="mt-10 grid grid-cols-2 gap-3">
                   {(isEnglish ? [["6 YEARS", "Model R&D and production"], ["AI-NATIVE", "Development organization"], ["HARNESS", "Agent orchestration"], ["HUMAN-LED", "Final judgment and approval"]] : [["6 YEARS", "모델 개발·상용 운영"], ["AI-NATIVE", "에이전트 중심 개발 조직"], ["HARNESS", "역할 구성·조율·평가"], ["HUMAN-LED", "최종 판단과 승인"]]).map(([value, label]) => (
                     <div key={label} className="rounded-2xl bg-slate-50 p-4"><strong className="block text-xl text-slate-950">{value}</strong><span className="mt-1 block text-xs leading-5 text-slate-500">{label}</span></div>
